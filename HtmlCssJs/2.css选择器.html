@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 子元素选择器 */
+        .father > .son {
+            color: blueviolet;
+        }
+
+        /* 后代选择器 */
+        .father p {
+            color: yellowgreen;
+            font-size: larger;
+        }
+
+        /* 相邻元素选择器 */
+        h3 + p {
+            background-color: aqua;
+        }
+
+        /* 伪类选择器 */
+        #element:hover {
+            background-color: brown;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="father">
+        <p class="son">这是一个子元素选择器示例</p>
+        <div class="div">
+            <p class="grandson">
+                这是一个后代选择器示例
+            </p>
+        </div>
+    </div>
+    
+    <p>这是一个普通的 p 标签</p>
+    <h3>这是一个相邻兄弟选择器示例</h3>
+    <p>这是另一个 p 标签</p>
+
+    <h3 id="element">这是一个伪类选择器</h3>
+</body>
+</html>
